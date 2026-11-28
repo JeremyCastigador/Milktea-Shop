@@ -1,0 +1,164 @@
+.order-container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #fffdfb 0%, #f7efe8 100%);
+  border: 1px solid rgba(110, 82, 65, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 18px 35px rgba(119, 86, 65, 0.12);
+  padding: 2rem;
+  color: #2d221d;
+}
+
+.order-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.order-header h2 {
+  margin: 0;
+  color: #2d221d;
+  font-size: clamp(1.8rem, 2vw, 2.4rem);
+}
+
+.order-count {
+  background: #f3e7dc;
+  color: #7d4d33;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.empty-msg {
+  padding: 2rem 1rem;
+  margin: 0;
+  text-align: center;
+  color: #7a5a47;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 14px;
+}
+
+.order-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(125, 77, 51, 0.08);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+}
+
+.order-item-main {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.drink-name {
+  font-weight: 700;
+  color: #2d221d;
+}
+
+.drink-qty {
+  background: #f9e3d2;
+  color: #7d4d33;
+  border-radius: 999px;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.drink-price {
+  color: #7d4d33;
+  font-weight: 800;
+}
+
+.order-summary {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(125, 77, 51, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.summary-label {
+  margin: 0 0 0.2rem;
+  color: #7a685d;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+.order-summary h3 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #2d221d;
+}
+
+.checkout-btn {
+  border: none;
+  border-radius: 12px;
+  background:#7d4d33;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background: #b38268;
+}
+
+.success-msg {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-radius: 14px;
+  background: #7d4d33;
+  color: #fff;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 800;
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 560px) {
+  .order-container {
+    padding: 1.2rem;
+  }
+
+  .order-header,
+  .order-summary,
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .checkout-btn {
+    width: 100%;
+  }
+}
